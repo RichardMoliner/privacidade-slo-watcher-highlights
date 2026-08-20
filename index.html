@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Política de Privacidade — SLO Watch</title>
+<style>
+  :root {
+    --ink: #172b4d;
+    --ink-soft: #44546f;
+    --muted: #6b7789;
+    --line: #dfe4ea;
+    --accent: #0052cc;
+    --accent-soft: #e9f0ff;
+    --bg: #fbfbfc;
+    --surface: #ffffff;
+    --radius: 10px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  header.hero {
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+
+  .subtitle {
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0;
+  }
+
+  .updated {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 14px;
+  }
+
+  .updated strong { color: var(--ink-soft); }
+
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 22px;
+    margin: 32px 0 44px;
+  }
+
+  nav.toc p {
+    margin: 0 0 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  nav.toc ol {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    -webkit-columns: 2;
+    column-gap: 24px;
+  }
+
+  nav.toc li { margin-bottom: 6px; break-inside: avoid; }
+
+  nav.toc a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 13.5px;
+  }
+
+  nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+
+  section {
+    margin-bottom: 40px;
+    scroll-margin-top: 24px;
+  }
+
+  h2 {
+    font-size: 19px;
+    margin: 0 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  h2 .num {
+    display: inline-block;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    margin-right: 8px;
+  }
+
+  h3 {
+    font-size: 15px;
+    margin: 20px 0 8px;
+    color: var(--ink-soft);
+  }
+
+  p { margin: 0 0 14px; color: var(--ink-soft); font-size: 15px; }
+
+  ul, ol.list { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; color: var(--ink-soft); font-size: 15px; }
+
+  code {
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-family: "SF Mono", Menlo, Consolas, monospace;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin: 16px 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 16px;
+    font-size: 13.5px;
+  }
+
+  th, td {
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  th {
+    color: var(--muted);
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  td { color: var(--ink-soft); }
+  td code { white-space: nowrap; }
+
+  .badge-no {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #2e7d32;
+    background: #e8f5e9;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+
+  .contact {
+    background: var(--accent-soft);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+  }
+
+  .contact p { color: var(--ink-soft); }
+  .contact strong { color: var(--ink); }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12.5px;
+  }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 36px 18px 72px; }
+    h1 { font-size: 26px; }
+    nav.toc ol { columns: 1; -webkit-columns: 1; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="eyebrow">Política de Privacidade</span>
+      <h1>SLO Watch — Jira Board Highlighter</h1>
+      <p class="subtitle">Extensão de Chrome de uso interno, desenvolvida para destacar prazos de SLO nos boards do Jira e trazer indicadores agregados de acompanhamento.</p>
+      <p class="updated">Última atualização: <strong>20 de agosto de 2026</strong></p>
+    </header>
+
+    <nav class="toc" aria-label="Sumário">
+      <p>Nesta página</p>
+      <ol>
+        <li><a href="#resumo">Resumo em uma frase</a></li>
+        <li><a href="#quem-somos">Quem publica esta extensão</a></li>
+        <li><a href="#dados-acessados">Dados que a extensão acessa</a></li>
+        <li><a href="#dados-armazenados">Dados armazenados localmente</a></li>
+        <li><a href="#dados-nao-coletados">O que a extensão NÃO faz</a></li>
+        <li><a href="#permissoes">Permissões solicitadas</a></li>
+        <li><a href="#terceiros">Compartilhamento com terceiros</a></li>
+        <li><a href="#seguranca">Segurança e retenção</a></li>
+        <li><a href="#criancas">Uso por menores de idade</a></li>
+        <li><a href="#mudancas">Mudanças nesta política</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ol>
+    </nav>
+
+    <section id="resumo">
+      <h2><span class="num">01</span>Resumo em uma frase</h2>
+      <p>A extensão só lê dados que já estão na tela do board do Jira que você tem aberto e logado, processa tudo dentro do seu navegador, e não envia nada para nenhum servidor de terceiros — o único destino de qualquer requisição de rede feita pela extensão é a própria instância do Jira da Betha Sistemas.</p>
+    </section>
+
+    <section id="quem-somos">
+      <h2><span class="num">02</span>Quem publica esta extensão</h2>
+      <p>SLO Watch é uma ferramenta interna criada para o time de Sustentação da Betha Sistemas, com o objetivo de tornar mais visível, direto nos cards do board Jira, se um chamado está dentro do prazo de SLO, e agregar esses indicadores num painel resumido.</p>
+      <p>Ela foi desenhada especificamente para funcionar com a instância de Jira da Betha Sistemas (<code>desenv.betha.com.br</code> e <code>atendimento.betha.com.br</code>) e não se conecta a nenhum outro Jira, site ou serviço.</p>
+    </section>
+
+    <section id="dados-acessados">
+      <h2><span class="num">03</span>Dados que a extensão acessa</h2>
+      <p>Para funcionar, a extensão lê informações que já estão disponíveis para você dentro do board do Jira que você tem aberto, usando a sua própria sessão logada (ela não tem login ou credenciais próprios):</p>
+      <ul>
+        <li>Campos exibidos no card: chave do chamado, resumo, prioridade, tipo, status, data de entrega/vencimento configurada no campo do Jira, tempo restante de SLO e quantidade de chamados vinculados.</li>
+        <li>Estrutura do board: nome das colunas e das swimlanes (raias), usada só para saber se um chamado está numa coluna "finalizada" e para os filtros do popup.</li>
+        <li>Nome de quem está atribuído ao chamado (assignee), exibido como já aparece no board.</li>
+      </ul>
+      <p>Todos esses dados são lidos diretamente da página do Jira que você já está vendo, ou da própria API do board (<code>/rest/greenhopper/.../allData.json</code>), usando a mesma sessão do seu navegador — nenhuma senha, token ou credencial é solicitada pela extensão.</p>
+    </section>
+
+    <section id="dados-armazenados">
+      <h2><span class="num">04</span>Dados armazenados localmente</h2>
+      <p>A extensão guarda uma pequena quantidade de preferências no <code>chrome.storage.local</code> do seu navegador — um espaço de armazenamento local que não sai da sua máquina e não é sincronizado com nenhum servidor:</p>
+      <div class="card">
+        <table>
+          <thead>
+            <tr><th>O que é salvo</th><th>Para quê</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Filtro de tipo de chamado selecionado no popup</td>
+              <td>Lembrar sua última seleção ao reabrir o popup no mesmo board</td>
+            </tr>
+            <tr>
+              <td>Filtro de swimlane selecionado no popup</td>
+              <td>Mesma finalidade, para a seleção de swimlane</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Esses dados ficam só no seu computador. Desinstalar a extensão apaga esse armazenamento automaticamente.</p>
+    </section>
+
+    <section id="dados-nao-coletados">
+      <h2><span class="num">05</span>O que a extensão NÃO faz</h2>
+      <ul>
+        <li><span class="badge-no">Não</span> envia dados para nenhum servidor próprio, de analytics ou de terceiros.</li>
+        <li><span class="badge-no">Não</span> usa cookies de rastreamento, pixels ou qualquer mecanismo de analytics.</li>
+        <li><span class="badge-no">Não</span> coleta, vende ou compartilha informações pessoais com anunciantes.</li>
+        <li><span class="badge-no">Não</span> se conecta a serviços de mensagens (Telegram, Google Chat, e-mail, etc.). Envio de notificações não faz parte desta extensão — se sua organização usa um mecanismo interno de alertas, ele roda separado, fora do navegador, e não tem relação com o que esta extensão coleta ou acessa.</li>
+        <li><span class="badge-no">Não</span> solicita nem armazena login, senha ou token de acesso ao Jira.</li>
+        <li><span class="badge-no">Não</span> funciona fora das páginas do Jira da Betha Sistemas listadas nesta política.</li>
+      </ul>
+    </section>
+
+    <section id="permissoes">
+      <h2><span class="num">06</span>Permissões solicitadas</h2>
+      <p>O Chrome pede para você aprovar algumas permissões na instalação. Aqui está o porquê de cada uma:</p>
+      <div class="card">
+        <table>
+          <thead>
+            <tr><th>Permissão</th><th>Motivo</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>storage</code></td>
+              <td>Salvar localmente as preferências de filtro do popup (item 4 acima)</td>
+            </tr>
+            <tr>
+              <td><code>activeTab</code></td>
+              <td>Descobrir a URL da aba ativa quando você abre o popup, para saber qual board consultar</td>
+            </tr>
+            <tr>
+              <td><code>desenv.betha.com.br</code></td>
+              <td>Rodar o realce visual nos cards e consultar a API do board (ambiente de desenvolvimento/homologação)</td>
+            </tr>
+            <tr>
+              <td><code>atendimento.betha.com.br</code></td>
+              <td>Mesma finalidade, no ambiente de atendimento/produção</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="terceiros">
+      <h2><span class="num">07</span>Compartilhamento com terceiros</h2>
+      <p>Esta extensão não compartilha nenhum dado com terceiros, porque ela simplesmente não envia dados para fora do seu navegador — a única comunicação de rede que ela faz é com a própria instância do Jira da Betha Sistemas, usando a sua sessão já autenticada, para ler informações que você já teria acesso navegando manualmente pelo board.</p>
+    </section>
+
+    <section id="seguranca">
+      <h2><span class="num">08</span>Segurança e retenção</h2>
+      <p>Como nenhum dado sai do seu navegador, não existe um servidor externo onde essas informações fiquem retidas. As únicas informações persistidas são as preferências de filtro descritas no item 4, guardadas localmente até você removê-las manualmente ou desinstalar a extensão.</p>
+    </section>
+
+    <section id="criancas">
+      <h2><span class="num">09</span>Uso por menores de idade</h2>
+      <p>Esta é uma ferramenta de uso corporativo interno, destinada a colaboradores da Betha Sistemas no exercício de suas funções. Ela não é direcionada a menores de idade e não foi desenhada para uso por crianças.</p>
+    </section>
+
+    <section id="mudancas">
+      <h2><span class="num">10</span>Mudanças nesta política</h2>
+      <p>Se o funcionamento da extensão mudar de um jeito que afete os dados acessados ou armazenados, esta página será atualizada e a data no topo será revisada. Recomendamos revisitar esta página periodicamente se você tiver dúvidas sobre o que a extensão faz.</p>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2 style="border:none;padding:0;">Contato</h2>
+      <p>Dúvidas sobre esta política ou sobre o funcionamento da extensão podem ser enviadas para:</p>
+      <p><strong>[NOME] — [e-mail de contato aqui]</strong><br />Betha Sistemas</p>
+    </section>
+
+    <footer>
+      SLO Watch — Jira Board Highlighter. Ferramenta interna, não afiliada ou endossada pela Atlassian.
+    </footer>
+  </div>
+</body>
+</html>
